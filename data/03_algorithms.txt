@@ -1,0 +1,2 @@
+Algorithms solve problems. KMP and Rabin-Karp perform string matching.
+Data structures and algorithms help a search engine work quickly.

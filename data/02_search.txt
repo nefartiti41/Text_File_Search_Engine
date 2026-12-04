@@ -1,0 +1,2 @@
+A search engine finds documents quickly. A search engine uses an inverted index.
+Search results can be ranked by word frequency.

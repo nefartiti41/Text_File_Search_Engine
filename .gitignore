@@ -1,0 +1,10 @@
+/bin/
+/obj/
+/search_engine
+/tests/test_matching
+*.exe
+*.o
+*.layout
+*.depend
+/demo100/
+__pycache__/

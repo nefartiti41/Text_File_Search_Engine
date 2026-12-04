@@ -1,0 +1,2 @@
+C++ is a programming language. Learning C++ is fun.
+A search engine uses data structures to find information.
